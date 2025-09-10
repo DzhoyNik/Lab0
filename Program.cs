@@ -104,6 +104,7 @@ namespace ConsoleApp1
                     case 2:
                         Console.Clear();
                         SecondTask();
+                        Console.Clear();
                         continue;
 
                     case 3:
@@ -167,6 +168,8 @@ namespace ConsoleApp1
                         Console.WriteLine($"* Количество экземпляров: {book.copies}");
                     }
 
+                    Console.WriteLine("\nНажмите любую кнопку, чтобы продолжить");
+                    Console.ReadLine();
                     break;
 
                 case 2:
@@ -175,6 +178,9 @@ namespace ConsoleApp1
                     Console.Write("Введите год: ");
                     int year = Convert.ToInt32(Console.ReadLine());
                     Console.Write($"Количество экземляров за {year}: {data.FindCopiesByYear(year)}\n");
+
+                    Console.WriteLine("\nНажмите любую кнопку, чтобы продолжить");
+                    Console.ReadLine();
                     break;
             }
         }
