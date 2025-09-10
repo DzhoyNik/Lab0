@@ -1,0 +1,122 @@
+﻿[
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "copies": 5,
+    "year": 1949
+  },
+  {
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "copies": 7,
+    "year": 1945
+  },
+  {
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "copies": 8,
+    "year": 1866
+  },
+  {
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "copies": 6,
+    "year": 1880
+  },
+  {
+    "title": "The Master and Margarita",
+    "author": "Mikhail Bulgakov",
+    "copies": 12,
+    "year": 1967
+  },
+  {
+    "title": "The White Guard",
+    "author": "Mikhail Bulgakov",
+    "copies": 5,
+    "year": 1926
+  },
+  {
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "copies": 15,
+    "year": 1997
+  },
+  {
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J.K. Rowling",
+    "copies": 14,
+    "year": 1998
+  },
+  {
+    "title": "Three Comrades",
+    "author": "Erich Maria Remarque",
+    "copies": 7,
+    "year": 1936
+  },
+  {
+    "title": "All Quiet on the Western Front",
+    "author": "Erich Maria Remarque",
+    "copies": 10,
+    "year": 1928
+  },
+  {
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "copies": 10,
+    "year": 1877
+  },
+  {
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "copies": 9,
+    "year": 1869
+  },
+  {
+    "title": "At the Bottom",
+    "author": "Maxim Gorky",
+    "copies": 6,
+    "year": 1902
+  },
+  {
+    "title": "Childhood",
+    "author": "Maxim Gorky",
+    "copies": 8,
+    "year": 1913
+  },
+  {
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "copies": 9,
+    "year": 1883
+  },
+  {
+    "title": "Strange Case of Dr Jekyll and Mr Hyde",
+    "author": "Robert Louis Stevenson",
+    "copies": 11,
+    "year": 1886
+  },
+  {
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "copies": 20,
+    "year": 1943
+  },
+  {
+    "title": "Night Flight",
+    "author": "Antoine de Saint-Exupéry",
+    "copies": 6,
+    "year": 1931
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "copies": 11,
+    "year": 1951
+  },
+  {
+    "title": "Franny and Zooey",
+    "author": "J.D. Salinger",
+    "copies": 5,
+    "year": 1961
+  }
+]
